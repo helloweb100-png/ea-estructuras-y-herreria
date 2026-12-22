@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EA Estructuras y Herrerías | Portones, estructuras de acero y herrería a medida</title>
+<meta name="description" content="Portones, estructuras de acero, pergolados y muebles de herrería a tu medida. Diseño, fabricación e instalación en Puebla, CDMX y todo México. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#0A0A0B">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="EA Estructuras y Herrerías | Portones, estructuras de acero y herrería a medida">
+<meta property="og:description" content="Calculamos, fabricamos e instalamos portones, estructuras de acero, pergolados y muebles de herrería a medida. Puebla, CDMX y todo México.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="EA Estructuras y Herrerías">
+<meta property="og:image" content="assets/img/porton-moderno.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/logo-ea.png">
+<link rel="apple-touch-icon" href="assets/logo-ea.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Great+Vibes&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/porton-moderno.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>
+/* Mejora progresiva: .js activa estados iniciales de animación; .motion solo si no hay reduced-motion */
+(function(d){var h=d.documentElement;h.classList.add('js');
+var m=!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+if(m)h.classList.add('motion');
+setTimeout(function(){h.classList.add('ready')},2500);
+setTimeout(function(){if(!window.__eaOk){h.classList.remove('motion');h.classList.add('show-all')}
+},5000);})(document);
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "EA Estructuras y Herrerías",
+  "description": "Estructuras de acero y herrería a medida: portones, fachadas, techos, pergolados, escaleras, barandales, rejas, puertas de herrería y muebles de herrería. Diseño, fabricación e instalación.",
+  "telephone": "+52 55 2563 9482",
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Puebla" },
+    { "@type": "AdministrativeArea", "name": "Ciudad de México" },
+    { "@type": "Country", "name": "México" }
+  ],
+  "founder": { "@type": "Person", "name": "Eduardo Charis", "jobTitle": "Ingeniero" },
+  "knowsAbout": ["Portones", "Estructuras de acero", "Pergolados", "Escaleras y barandales", "Rejas", "Puertas de herrería", "Muebles de herrería", "Cálculo estructural"]
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ CARGADOR · EL PORTÓN ============ -->
+<div id="cargador" aria-hidden="true">
+  <div class="carga__hoja carga__hoja--izq"></div>
+  <div class="carga__hoja carga__hoja--der"></div>
+  <div class="carga__junta"></div>
+  <div class="carga__contenido">
+    <div class="carga__logo"><img src="assets/logo-ea.png" alt="" width="170" height="60"></div>
+    <div class="carga__linea">
+      <i class="carga__fill"></i>
+      <i class="carga__chispa">
+        <s style="--dx:-14px;--dy:-16px;--d:0s"></s><s style="--dx:10px;--dy:-20px;--d:.08s"></s><s style="--dx:-6px;--dy:-26px;--d:.16s"></s>
+        <s style="--dx:16px;--dy:-12px;--d:.24s"></s><s style="--dx:-18px;--dy:-8px;--d:.32s"></s><s style="--dx:4px;--dy:-30px;--d:.4s"></s>
+      </i>
+    </div>
+    <div class="carga__meta"><span class="carga__n" id="cargaN">000%</span><span class="carga__words"><b>CÁLCULO</b><b>FABRICACIÓN</b><b>MONTAJE</b></span></div>
+  </div>
+</div>
+
+<div class="progreso" aria-hidden="true"><i></i></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="hdr__logo" href="#inicio" aria-label="EA Estructuras y Herrerías, ir al inicio">
+      <img src="assets/logo.png" alt="Logotipo de EA Estructuras y Herrerías" width="62" height="42">
+    </a>
+    <nav class="hdr__nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#muebles">Muebles</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--gold btn--sm btn--magnetic hdr__cta" href="#contacto" data-wa="Hola, vi su página y quiero mi cotización." data-cursor="COTIZAR">Quiero mi cotización</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#proceso" style="--i:1">Proceso</a>
+    <a href="#muebles" style="--i:2">Muebles</a>
+    <a href="#especialidades" style="--i:3">Especialidades</a>
+    <a href="#cobertura" style="--i:4">Cobertura</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="btn btn--gold btn--block" href="#contacto" data-wa="Hola, vi su página y quiero mi cotización.">Quiero mi cotización</a>
+    <a class="menu__tel" href="tel:+525525639482">55 2563 9482</a>
+  </div>
+</div>
+
+<main id="contenido">
+
+<!-- ============ S1 · HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="t-hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__floor" aria-hidden="true"></div>
+  <canvas class="hero__wire" id="heroWire" aria-hidden="true"></canvas>
+  <canvas class="hero__sparks" id="heroSparks" aria-hidden="true"></canvas>
+
+  <div class="hero__inner wrap">
+    <div class="hero__txt">
+      <p class="eyebrow hero__eyebrow">Estructuras de acero · Portones · Herrería a medida</p>
+      <h1 id="t-hero" class="hero__h1">
+        <span class="linea"><span class="linea__in">Forjamos acero.</span></span>
+        <span class="linea"><span class="linea__in linea__in--gold">Levantamos presencia.</span></span>
+        <span class="sr-only"> — EA Estructuras y Herrerías: estructuras de acero, portones y herrería a medida en Puebla, CDMX y todo México</span>
+      </h1>
+      <p class="hero__sub">Calculamos, fabricamos e instalamos estructuras, portones y piezas de herrería únicas para tu hogar, tu comercio y esos espacios que quieres que impresionen. Un ingeniero al frente de cada proyecto.</p>
+      <div class="hero__cta">
+        <a class="btn btn--gold btn--lg btn--magnetic" href="#contacto" data-wa="Hola, vi su página y quiero cotizar un proyecto de herrería/estructuras." data-cursor="COTIZAR">Quiero cotizar mi proyecto</a>
+        <a class="btn btn--line btn--lg" href="#servicios" data-cursor="VER">Ver lo que fabricamos</a>
+      </div>
+      <p class="hero__micro"><span class="dot-live" aria-hidden="true"></span>Atención personalizada · Presupuestos sin compromiso</p>
+    </div>
+
+    <div class="hero__card" id="heroCard">
+      <div class="card__float">
+        <div class="card__tilt" id="cardTilt">
+          <div class="card__frame">
+            <div class="card__clip foto">
+              <img class="card__img" src="assets/img/porton-moderno.jpg" width="603" height="700" alt="Portón residencial de acero negro con lamas, madera y panel calado, con luz LED cálida" fetchpriority="high" decoding="async">
+              <span class="scan" aria-hidden="true"></span>
+            </div>
+            <i class="corner corner--tl" aria-hidden="true"></i><i class="corner corner--tr" aria-hidden="true"></i>
+            <i class="corner corner--bl" aria-hidden="true"></i><i class="corner corner--br" aria-hidden="true"></i>
+            <span class="card__tag">Portón residencial · Diseño a medida</span>
+          </div>
+          <span class="chip-hud chip-hud--1">Acero de alta calidad</span>
+          <span class="chip-hud chip-hud--2">Pintura electrostática</span>
+          <span class="chip-hud chip-hud--3">Instalación profesional</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__base">
+    <div class="cinta" aria-hidden="true"></div>
+    <div class="marq marq--hero" aria-label="Lo que fabricamos: portones, fachadas, estructuras, techos, pergolados, escaleras, barandales, rejas, puertas de herrería y muebles de herrería">
+      <div class="marq__track" aria-hidden="true">
+        <div class="marq__group"><span>Portones</span><span class="o">•</span><span class="o">Fachadas</span><span class="o">•</span><span>Estructuras</span><span class="o">•</span><span class="o">Techos</span><span class="o">•</span><span>Pergolados</span><span class="o">•</span><span class="o">Escaleras</span><span class="o">•</span><span>Barandales</span><span class="o">•</span><span class="o">Rejas</span><span class="o">•</span><span>Puertas de herrería</span><span class="o">•</span><span class="o">Muebles de herrería</span><span class="o">•</span></div>
+        <div class="marq__group"><span>Portones</span><span class="o">•</span><span class="o">Fachadas</span><span class="o">•</span><span>Estructuras</span><span class="o">•</span><span class="o">Techos</span><span class="o">•</span><span>Pergolados</span><span class="o">•</span><span class="o">Escaleras</span><span class="o">•</span><span>Barandales</span><span class="o">•</span><span class="o">Rejas</span><span class="o">•</span><span>Puertas de herrería</span><span class="o">•</span><span class="o">Muebles de herrería</span><span class="o">•</span></div>
+      </div>
+    </div>
+  </div>
+  <a class="cue" href="#manifiesto" aria-label="Deslizar hacia abajo"><i aria-hidden="true"></i><span>Desliza</span></a>
+</section>
+
+<!-- ============ S2 · MANIFIESTO + PILARES ============ -->
+<section class="mani" id="manifiesto" data-scene="mani" aria-labelledby="t-mani">
+  <div class="mani__sticky">
+    <div class="wrap mani__wrap">
+      <p class="eyebrow">01 — Manifiesto</p>
+      <h2 id="t-mani" class="mani__txt" data-split>No hacemos herrería de catálogo. Calculamos, forjamos y montamos piezas de <b class="kw">acero</b> que nacen de tu espacio, tu estilo y tu exigencia: <b class="kw">portones</b> que imponen, <b class="kw">estructuras</b> que sostienen y <b class="kw">muebles</b> que se quedan en casa.</h2>
+      <span class="cota cota--v" aria-hidden="true">ESC. 1:1</span>
+
+      <ul class="pilares">
+        <li class="pilar">
+          <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tr" pathLength="1" d="M10 12h44M10 52h44M32 12v40"/><path class="tr" pathLength="1" d="M10 60h44M10 56v8M54 56v8"/></svg>
+          <h3>Diseño a medida</h3><p>Creamos piezas según tu espacio y estilo.</p>
+        </li>
+        <li class="pilar">
+          <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tr" pathLength="1" d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z"/><path class="tr" pathLength="1" d="M22 32l7 7 13-14"/></svg>
+          <h3>Materiales resistentes</h3><p>Acero de alta calidad.</p>
+        </li>
+        <li class="pilar">
+          <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="tr" pathLength="1" cx="32" cy="30" r="17"/><circle class="tr" pathLength="1" cx="32" cy="30" r="7"/><path class="tr" pathLength="1" d="M49 30h5M44 42l3.6 3.6M32 47v5M20 42l-3.6 3.6M15 30h-5M20 18l-3.6-3.6M32 13V8M44 18l3.6-3.6M8 58h48M16 58v-4M24 58v-3M32 58v-4M40 58v-3M48 58v-4"/></svg>
+          <h3>Acabados premium</h3><p>Pintura electrostática y detalles únicos.</p>
+        </li>
+        <li class="pilar">
+          <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="tr" pathLength="1" d="M8 30L32 8l24 22"/><path class="tr" pathLength="1" d="M14 26v28h36V26M26 54V38h12v16"/></svg>
+          <h3>Instalación profesional</h3><p>Trabajo limpio y garantizado.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 · SERVICIOS ============ -->
+<section class="sec srv-sec" id="servicios" aria-labelledby="t-srv">
+  <div class="wrap">
+    <header class="sec-head reveal" data-reveal="up">
+      <p class="eyebrow">02 — Servicios</p>
+      <h2 id="t-srv">Lo que levantamos.</h2>
+      <p class="lead">Cuatro líneas de trabajo, un mismo estándar: acero bien calculado, bien soldado y bien terminado.</p>
+    </header>
+
+    <div class="srv-row reveal" data-reveal="up" data-delay="100" id="srvRow">
+      <article class="srv is-active foto" data-i="0">
+        <img class="srv__img" src="assets/img/porton-residencial.jpg" width="306" height="262" alt="Portón residencial de lamas negras con detalles en madera y perforado decorativo" loading="lazy">
+        <div class="srv__shade" aria-hidden="true"></div>
+        <h3 class="srv__head"><button class="srv__btn" type="button" aria-expanded="true" aria-controls="srv-p1" data-cursor="VER"><span class="srv__num">01</span><span class="srv__title">Portones y fachadas</span><span class="srv__ico" aria-hidden="true"></span></button></h3>
+        <div class="srv__panel" id="srv-p1">
+          <p>Residenciales, clásicos o modernos: lamas, calados y forja con presencia desde la calle.</p>
+          <ul class="tags"><li>Portones</li><li>Fachadas</li><li>Puertas de herrería</li><li>Rejas</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar un portón o fachada." data-cursor="COTIZAR">Cotizar mi portón</a>
+        </div>
+        <span class="srv__bar" aria-hidden="true"></span>
+      </article>
+
+      <article class="srv foto" data-i="1">
+        <img class="srv__img" src="assets/img/pergola.jpg" width="312" height="262" alt="Pérgola de estructura metálica con techo de lamas y luces cálidas sobre una terraza" loading="lazy">
+        <div class="srv__shade" aria-hidden="true"></div>
+        <h3 class="srv__head"><button class="srv__btn" type="button" aria-expanded="false" aria-controls="srv-p2" data-cursor="VER"><span class="srv__num">02</span><span class="srv__title">Estructuras de acero</span><span class="srv__ico" aria-hidden="true"></span></button></h3>
+        <div class="srv__panel" id="srv-p2">
+          <p>Estructuras metálicas, techos y pergolados calculados para cargar lo que importa y verse como arquitectura.</p>
+          <ul class="tags"><li>Estructuras</li><li>Techos</li><li>Pergolados</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar una estructura de acero." data-cursor="COTIZAR">Cotizar mi estructura</a>
+        </div>
+        <span class="srv__bar" aria-hidden="true"></span>
+      </article>
+
+      <article class="srv foto" data-i="2">
+        <img class="srv__img" src="assets/img/escalera.jpg" width="306" height="262" alt="Escalera de acero con barandal metálico y paneles calados en una fachada moderna" loading="lazy">
+        <div class="srv__shade" aria-hidden="true"></div>
+        <h3 class="srv__head"><button class="srv__btn" type="button" aria-expanded="false" aria-controls="srv-p3" data-cursor="VER"><span class="srv__num">03</span><span class="srv__title">Escaleras y barandales</span><span class="srv__ico" aria-hidden="true"></span></button></h3>
+        <div class="srv__panel" id="srv-p3">
+          <p>Líneas limpias, paso firme: escaleras y barandales que conectan espacios con seguridad y estilo.</p>
+          <ul class="tags"><li>Escaleras</li><li>Barandales</li><li>Decoración en metal</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar una escalera o barandal." data-cursor="COTIZAR">Cotizar mi escalera</a>
+        </div>
+        <span class="srv__bar" aria-hidden="true"></span>
+      </article>
+
+      <article class="srv foto srv--mueble" data-i="3">
+        <img class="srv__img" src="assets/img/mueble-repisa.jpg" width="440" height="200" alt="Consola y repisas de herrería con madera" loading="lazy">
+        <div class="srv__shade" aria-hidden="true"></div>
+        <h3 class="srv__head"><button class="srv__btn" type="button" aria-expanded="false" aria-controls="srv-p4" data-cursor="VER"><span class="srv__num">04</span><span class="srv__title">Muebles de herrería</span><span class="srv__ico" aria-hidden="true"></span></button></h3>
+        <div class="srv__panel" id="srv-p4">
+          <p>Mesas, sillas, bancas, camas, repisas y escritorios con alma de taller.</p>
+          <ul class="tags"><li>Mesas</li><li>Sillas</li><li>Camas</li><li>Repisas</li><li>Escritorios</li></ul>
+          <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero cotizar un mueble de herrería a medida." data-cursor="COTIZAR">Quiero mi mueble a medida</a>
+        </div>
+        <span class="srv__bar" aria-hidden="true"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 · PROCESO PINEADO ============ -->
+<section class="proceso" id="proceso" aria-labelledby="t-proceso">
+  <div class="wrap proceso__head reveal" data-reveal="up">
+    <p class="eyebrow">03 — Proceso</p>
+    <h2 id="t-proceso">Cálculo. Fabricación. Montaje de lujo.</h2>
+  </div>
+
+  <div class="proceso__scene" data-scene="proceso" id="procesoScene">
+    <div class="proceso__sticky">
+      <div class="rail" aria-hidden="true">
+        <i class="rail__beam"></i>
+        <span class="rail__node is-lit" data-n="0"><b>01</b></span>
+        <span class="rail__node" data-n="1"><b>02</b></span>
+        <span class="rail__node" data-n="2"><b>03</b></span>
+      </div>
+      <div class="proceso__stage" id="procesoStage">
+        <div class="proceso__intro" aria-hidden="true"><span>Del plano a la obra</span></div>
+
+        <article class="paso paso--1 is-active" data-step="0">
+          <div class="paso__img foto">
+            <img src="assets/img/proceso-calculo.jpg" width="815" height="300" alt="Estación de cálculo estructural con análisis ETABS en dos monitores" loading="lazy">
+            <span class="scanv scanv--a" aria-hidden="true"></span><span class="scanv scanv--b" aria-hidden="true"></span>
+            <span class="paso__label">ETABS Structural Analysis · Diseño estructural</span>
+          </div>
+          <div class="paso__txt">
+            <p class="paso__k">Antes · Cálculo</p>
+            <h3>Antes de cortar el primer perfil, lo analizamos.</h3>
+            <p>Diseño y revisión estructural con software de análisis (ETABS) para que cada pieza cargue lo que debe.</p>
+          </div>
+        </article>
+
+        <article class="paso paso--2" data-step="1">
+          <div class="paso__img foto">
+            <img src="assets/img/proceso-fabricacion.jpg" width="815" height="300" alt="Soldador fabricando una estructura metálica tipo árbol en el taller, con chispas" loading="lazy">
+            <canvas class="paso__sparks" id="procSparks" aria-hidden="true"></canvas>
+            <span class="paso__label">Taller · Soldadura · Estructura metálica</span>
+          </div>
+          <div class="paso__txt">
+            <p class="paso__k">Proceso · Fabricación</p>
+            <h3>En el taller el acero toma forma.</h3>
+            <p>Corte, soldadura y armado a mano, con precisión y pasión.</p>
+          </div>
+        </article>
+
+        <article class="paso paso--3" data-step="2">
+          <div class="paso__img foto">
+            <img src="assets/img/proceso-montaje.jpg" width="815" height="290" alt="Árbol de acero instalado en una boutique de aeropuerto bajo un techo con cielo de galaxia" loading="lazy">
+            <i class="tw" style="--x:22%;--y:18%;--d:0s" aria-hidden="true"></i><i class="tw" style="--x:48%;--y:10%;--d:.6s" aria-hidden="true"></i><i class="tw" style="--x:71%;--y:22%;--d:1.2s" aria-hidden="true"></i>
+            <i class="tw" style="--x:84%;--y:12%;--d:.3s" aria-hidden="true"></i><i class="tw" style="--x:35%;--y:34%;--d:1.8s" aria-hidden="true"></i><i class="tw" style="--x:60%;--y:40%;--d:.9s" aria-hidden="true"></i>
+            <i class="tw" style="--x:12%;--y:46%;--d:1.5s" aria-hidden="true"></i><i class="tw" style="--x:92%;--y:38%;--d:2.1s" aria-hidden="true"></i>
+            <span class="paso__label">Montaje final · Ejemplo de montaje de lujo</span>
+          </div>
+          <div class="paso__txt">
+            <p class="paso__k">Después · Montaje de lujo</p>
+            <h3>Así se ve el acero cuando se vuelve arquitectura.</h3>
+            <p>Instalación limpia, profesional y garantizada. Un árbol metálico bajo un cielo de galaxia.</p>
+            <a class="btn btn--gold" href="#contacto" data-wa="Hola, estoy listo para empezar mi proyecto. ¿Me ayudan con una cotización?" data-cursor="COTIZAR">Estoy listo para empezar el mío</a>
+          </div>
+        </article>
+
+        <div class="hud" aria-hidden="true">
+          <i class="corner corner--tl"></i><i class="corner corner--tr"></i><i class="corner corner--bl"></i><i class="corner corner--br"></i>
+          <i class="hud__cross"></i>
+          <span class="hud__chip" id="hudChip">PASO 01/03</span>
+          <span class="hud__coords" id="hudCoords">X 000 · Y 000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 · EL PORTÓN ============ -->
+<section class="puerta" id="puerta" data-scene="puerta" aria-labelledby="t-puerta">
+  <div class="puerta__sticky">
+    <div class="puerta__fondo">
+      <div class="puerta__luz" aria-hidden="true"></div>
+      <div class="puerta__words" aria-hidden="true"><span>Abre</span><span>tu proyecto</span></div>
+      <div class="puerta__cont">
+        <p class="eyebrow">04 — Tu proyecto</p>
+        <h2 id="t-puerta">Todo gran proyecto empieza con una puerta abierta.</h2>
+        <p>Cuéntanos qué imaginas. Nosotros lo calculamos, lo fabricamos y lo instalamos.</p>
+        <a class="btn btn--gold btn--lg btn--magnetic" href="#contacto" data-wa="Hola, quiero abrir la puerta a mi proyecto. Me gustaría cotizar." data-cursor="COTIZAR">Abre la puerta a tu proyecto</a>
+        <p class="firma" aria-label="Ing. Eduardo Charis"><span class="firma__in">Ing. Eduardo Charis</span></p>
+      </div>
+    </div>
+    <div class="puerta__hojas" aria-hidden="true">
+      <div class="puerta__card">
+        <div class="hoja hoja--izq"></div>
+        <div class="hoja hoja--der"></div>
+        <i class="puerta__junta"></i>
+        <i class="puerta__sombra"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 · MUEBLES (claro) ============ -->
+<section class="muebles bone" id="muebles" aria-labelledby="t-muebles">
+  <span class="cota cota--h" aria-hidden="true">PLANO 05 · MUEBLES · ESC. 1:10</span>
+  <div class="wrap muebles__wrap">
+    <div class="muebles__txt">
+      <div class="muebles__sticky">
+        <p class="eyebrow eyebrow--bone">05 — Muebles de herrería</p>
+        <h2 id="t-muebles">Herrería que se <em>queda</em> en casa.</h2>
+        <p class="lead">Mesas, sillas, bancas, camas, repisas y escritorios fabricados a mano: estructura de acero, cubiertas de madera y acabados que resisten el uso diario sin perder carácter.</p>
+        <ul class="tags tags--bone"><li>Mesas</li><li>Sillas</li><li>Bancas</li><li>Camas</li><li>Repisas</li><li>Escritorios</li><li>Decoración en metal</li></ul>
+        <a class="btn btn--dark btn--lg btn--magnetic" href="#contacto" data-wa="Hola, quiero cotizar un mueble de herrería a medida." data-cursor="COTIZAR">Quiero mi mueble a medida</a>
+      </div>
+    </div>
+
+    <div class="muebles__col">
+      <div class="marq marq--out" id="marqMuebles" aria-hidden="true">
+        <div class="marq__track"><div class="marq__group"><span>Mesas</span><span>·</span><span>Sillas</span><span>·</span><span>Bancas</span><span>·</span><span>Camas</span><span>·</span><span>Repisas</span><span>·</span></div><div class="marq__group"><span>Mesas</span><span>·</span><span>Sillas</span><span>·</span><span>Bancas</span><span>·</span><span>Camas</span><span>·</span><span>Repisas</span><span>·</span></div></div>
+      </div>
+      <div class="collage" id="collage">
+        <div class="pieza pieza--a reveal" data-reveal="mask" data-speed="0.05">
+          <div class="reveal__in"><div class="pieza__in" style="--fd:7s;--fp:0s"><figure class="pieza__fig"><div class="foto"><img src="assets/img/mueble-comedor.jpg" width="420" height="470" alt="Mesa de comedor de herrería con cubierta de madera y sillas negras de ratán" loading="lazy"></div><figcaption>Comedor en acero y madera</figcaption></figure></div></div>
+        </div>
+        <div class="pieza pieza--b reveal" data-reveal="mask" data-delay="100" data-speed="-0.12">
+          <div class="reveal__in"><div class="pieza__in" style="--fd:8s;--fp:-2s"><figure class="pieza__fig"><div class="foto"><img src="assets/img/mueble-repisa.jpg" width="440" height="200" alt="Consola y repisas de herrería con madera" loading="lazy"></div><figcaption>Mesas y escritorios</figcaption></figure></div></div>
+        </div>
+        <div class="pieza pieza--c reveal" data-reveal="mask" data-delay="200" data-speed="0.2">
+          <div class="reveal__in"><div class="pieza__in" style="--fd:6s;--fp:-4s"><figure class="pieza__fig"><div class="foto"><img src="assets/img/mueble-cama.jpg" width="440" height="200" alt="Cama y cabecera de herrería con madera" loading="lazy"></div><figcaption>Camas y cabeceras</figcaption></figure></div></div>
+        </div>
+        <div class="pieza pieza--d reveal" data-reveal="mask" data-delay="100" data-speed="-0.08">
+          <div class="reveal__in"><div class="pieza__in" style="--fd:9s;--fp:-1s"><figure class="pieza__fig"><div class="foto"><img src="assets/img/mueble-exterior.jpg" width="440" height="166" alt="Mesa y sillas de herrería para exteriores" loading="lazy"></div><figcaption>Muebles para exteriores</figcaption></figure></div></div>
+        </div>
+        <div class="pieza pieza--e reveal" data-reveal="mask" data-delay="200" data-speed="0.15">
+          <div class="reveal__in"><div class="pieza__in" style="--fd:7.5s;--fp:-3s"><figure class="pieza__fig"><div class="foto"><img src="assets/img/mueble-estanteria.jpg" width="440" height="166" alt="Repisas y escalera de herrería en una sala con plantas" loading="lazy"></div><figcaption>Repisas, escaleras y más</figcaption></figure></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 · ÍNDICE DE ESPECIALIDADES ============ -->
+<section class="sec idx-sec" id="especialidades" aria-labelledby="t-idx">
+  <div class="wrap">
+    <header class="sec-head reveal" data-reveal="up">
+      <p class="eyebrow">06 — Especialidades</p>
+      <h2 id="t-idx">Si es de metal, lo hacemos a tu medida.</h2>
+    </header>
+    <ol class="idx" id="idx">
+      <li class="idx__row reveal" data-reveal="up" data-delay="0" data-img="assets/img/porton-residencial.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">01</span><span class="idx__name">Portones</span><span class="idx__desc">Residenciales, clásicos y modernos</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/porton-residencial.jpg" width="306" height="262" alt="Portón residencial de lamas negras con detalles en madera y perforado decorativo" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: portones." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="60" data-img="assets/img/porton-moderno.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">02</span><span class="idx__name">Fachadas</span><span class="idx__desc">Presencia desde la calle</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/porton-moderno.jpg" width="603" height="700" alt="Portón residencial de acero negro con lamas, madera y panel calado, con luz LED cálida" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: fachadas." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="120" data-img="assets/img/pergola.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">03</span><span class="idx__name">Estructuras</span><span class="idx__desc">Acero calculado para cargar</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/pergola.jpg" width="312" height="262" alt="Pérgola de estructura metálica con techo de lamas y luces cálidas sobre una terraza" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: estructuras." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="180" data-img="assets/img/pergola.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">04</span><span class="idx__name">Techos</span><span class="idx__desc">Cubiertas metálicas a medida</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/pergola.jpg" width="312" height="262" alt="Techo de lamas metálicas sobre una terraza con luces cálidas" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: techos." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="240" data-img="assets/img/pergola.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">05</span><span class="idx__name">Pergolados</span><span class="idx__desc">Terrazas y jardines con carácter</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/pergola.jpg" width="312" height="262" alt="Pérgola de estructura metálica con techo de lamas sobre una terraza" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: pergolados." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="300" data-img="assets/img/escalera.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">06</span><span class="idx__name">Escaleras</span><span class="idx__desc">Líneas limpias, paso firme</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/escalera.jpg" width="306" height="262" alt="Escalera de acero con barandal metálico y paneles calados en una fachada moderna" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: escaleras." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="360" data-img="assets/img/escalera.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">07</span><span class="idx__name">Barandales</span><span class="idx__desc">Seguridad que también decora</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/escalera.jpg" width="306" height="262" alt="Barandal metálico con paneles calados en una escalera de acero" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: barandales." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="420" data-img="assets/img/porton-clasico.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">08</span><span class="idx__name">Rejas</span><span class="idx__desc">Protección con diseño</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/porton-clasico.jpg" width="312" height="262" alt="Portón clásico de herrería forjada con ornamentos entre muros de piedra y faroles" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: rejas." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="480" data-img="assets/img/porton-clasico.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">09</span><span class="idx__name">Puertas de herrería</span><span class="idx__desc">Entradas que se notan</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/porton-clasico.jpg" width="312" height="262" alt="Puerta clásica de herrería forjada con ornamentos entre muros de piedra" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: puertas de herrería." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+      <li class="idx__row reveal" data-reveal="up" data-delay="540" data-img="assets/img/mueble-comedor.jpg">
+        <button class="idx__btn" type="button" aria-expanded="false"><span class="idx__n">10</span><span class="idx__name">Muebles y decoración en metal</span><span class="idx__desc">Piezas únicas de taller</span><span class="idx__arr" aria-hidden="true">↗</span></button>
+        <div class="idx__more"><div class="idx__more-in"><img src="assets/img/mueble-comedor.jpg" width="420" height="470" alt="Mesa de comedor de herrería con cubierta de madera y sillas negras de ratán" loading="lazy"><a class="idx__link" href="#contacto" data-wa="Hola, quiero cotizar: muebles y decoración en metal." data-cursor="COTIZAR">Cotizar →</a></div></div>
+      </li>
+    </ol>
+  </div>
+  <div class="idx__preview" id="idxPrev" aria-hidden="true">
+    <div class="foto"><img id="idxImgA" src="assets/img/porton-residencial.jpg" alt="" width="306" height="262"><img id="idxImgB" src="assets/img/porton-residencial.jpg" alt="" width="306" height="262"></div>
+  </div>
+</section>
+
+<!-- ============ S8 · POR QUÉ EA (BENTO) ============ -->
+<section class="sec porque" id="porque" aria-labelledby="t-porque">
+  <div class="porque__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec-head reveal" data-reveal="up">
+      <p class="eyebrow">07 — Resistencia que se ve</p>
+      <h2 id="t-porque">Seis razones para confiar en tu acero.</h2>
+    </header>
+    <div class="bento">
+      <article class="bcard bcard--a reveal" data-reveal="up">
+        <div class="bcard__vis"><div class="ring-a"><svg viewBox="0 0 120 120" width="150" height="150" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="56" stroke="rgba(201,162,75,.35)" stroke-width="1" stroke-dasharray="3 7"/><circle cx="60" cy="60" r="44" stroke="rgba(201,162,75,.15)" stroke-width="1"/></svg><svg class="chk" viewBox="0 0 120 120" width="150" height="150" fill="none" aria-hidden="true"><path d="M36 62l16 16 32-38" stroke="url(#gchk)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/><defs><linearGradient id="gchk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8C979"/><stop offset="1" stop-color="#9A7424"/></linearGradient></defs></svg></div></div>
+        <div class="bcard__txt"><h3>Presupuestos sin compromiso</h3><p>Atención personalizada desde el primer mensaje. Te decimos qué se puede hacer y cuánto cuesta, sin presión.</p></div>
+      </article>
+      <article class="bcard bcard--b reveal" data-reveal="up" data-delay="100">
+        <div class="bcard__vis"><div class="tubo" aria-hidden="true"><i class="tubo__f tubo__f--1"></i><i class="tubo__f tubo__f--2"></i><i class="tubo__f tubo__f--3"></i><i class="tubo__f tubo__f--4"></i></div></div>
+        <div class="bcard__txt"><h3>Acero de alta calidad</h3><p>Perfiles y materiales seleccionados para que tu pieza dure.</p></div>
+      </article>
+      <article class="bcard bcard--c reveal" data-reveal="up" data-delay="200">
+        <div class="bcard__vis"><div class="muestra" aria-hidden="true"></div></div>
+        <div class="bcard__txt"><h3>Pintura electrostática</h3><p>Acabado uniforme y detalles únicos.</p></div>
+      </article>
+      <article class="bcard bcard--d reveal" data-reveal="up" data-delay="100">
+        <div class="bcard__vis"><div class="escudo" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#E8C979" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z"/><path d="M22 32l7 7 13-14"/></svg></div></div>
+        <div class="bcard__txt"><h3>Trabajo limpio y garantizado</h3><p>Instalación profesional, sin sorpresas.</p></div>
+      </article>
+      <article class="bcard bcard--e reveal" data-reveal="up" data-delay="200">
+        <div class="bcard__vis"><div class="chispero" aria-hidden="true"><b></b>
+          <i style="--dx:-46px;--dy:-52px;--t:0s"></i><i style="--dx:-24px;--dy:-64px;--t:.12s"></i><i style="--dx:0px;--dy:-70px;--t:.24s"></i><i style="--dx:26px;--dy:-62px;--t:.36s"></i>
+          <i style="--dx:48px;--dy:-50px;--t:.48s"></i><i style="--dx:-58px;--dy:-30px;--t:.6s"></i><i style="--dx:60px;--dy:-28px;--t:.72s"></i><i style="--dx:-34px;--dy:-44px;--t:.84s"></i>
+          <i style="--dx:36px;--dy:-46px;--t:.96s"></i><i style="--dx:-12px;--dy:-58px;--t:1.08s"></i><i style="--dx:14px;--dy:-72px;--t:1.2s"></i><i style="--dx:-64px;--dy:-14px;--t:1.3s"></i></div></div>
+        <div class="bcard__txt"><h3>Hecho a mano con precisión y pasión</h3><p>Cada soldadura, cada ángulo, cada detalle.</p></div>
+      </article>
+      <article class="bcard bcard--f reveal" data-reveal="up" data-delay="300">
+        <div class="bcard__vis"><svg class="graf" viewBox="0 0 200 80" width="200" height="80" fill="none" aria-hidden="true"><path d="M0 70H200M0 40H200M0 10H200" stroke="rgba(201,162,75,.12)"/><polyline pathLength="1" points="4,64 30,50 52,56 78,30 104,38 130,16 156,26 180,8 196,14" stroke="#E8C979" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle class="graf__dot" cx="196" cy="14" r="3.4" fill="#FF7A1A"/></svg></div>
+        <div class="bcard__txt"><h3>Cálculo estructural</h3><p>Análisis y diseño estructural antes de fabricar.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIVISOR · MARQUESINA GIGANTE ============ -->
+<div class="marq marq--giga" id="marqGiga" role="presentation" aria-hidden="true">
+  <div class="marq__track">
+    <div class="marq__group"><span>Resistencia que se ve</span><span class="o">·</span><span class="f">Diseño</span><span class="o">·</span><span>Forja</span><span class="o">·</span><span class="f">Acabado</span><span class="o">·</span></div>
+    <div class="marq__group"><span>Resistencia que se ve</span><span class="o">·</span><span class="f">Diseño</span><span class="o">·</span><span>Forja</span><span class="o">·</span><span class="f">Acabado</span><span class="o">·</span></div>
+  </div>
+</div>
+
+<!-- ============ S9 · COBERTURA ============ -->
+<section class="sec cob" id="cobertura" aria-labelledby="t-cob">
+  <div class="wrap cob__wrap">
+    <div class="cob__txt reveal" data-reveal="left">
+      <p class="eyebrow">08 — Cobertura</p>
+      <h2 id="t-cob">De Puebla a todo México.</h2>
+      <p class="lead">Fabricamos con precisión y llegamos hasta donde está tu proyecto: Puebla, CDMX y todo México.</p>
+      <ul class="chips-geo"><li><i aria-hidden="true"></i>Puebla</li><li><i aria-hidden="true"></i>CDMX</li><li><i aria-hidden="true"></i>Todo México</li></ul>
+      <a class="btn btn--gold btn--lg" href="#contacto" data-wa="Hola, mi proyecto está en [mi ciudad]. ¿Llegan hasta allá?" data-cursor="PREGUNTA">Pregunta si llegamos a tu ciudad</a>
+    </div>
+    <div class="cob__vis reveal" data-reveal="zoom" data-delay="150">
+      <div class="radar" aria-hidden="true">
+        <i class="wave"></i><i class="wave"></i><i class="wave"></i>
+        <svg class="orb orb--1" viewBox="0 0 360 360"><defs><path id="c1" d="M180,180 m-158,0 a158,158 0 1,1 316,0 a158,158 0 1,1 -316,0"/></defs><text><textPath href="#c1" startOffset="0">PUEBLA • CDMX • TODO MÉXICO • PUEBLA • CDMX • TODO MÉXICO • </textPath></text></svg>
+        <svg class="orb orb--2" viewBox="0 0 360 360"><defs><path id="c2" d="M180,180 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs><text><textPath href="#c2" startOffset="0">DISEÑO • FORJA • ACABADO • DISEÑO • FORJA • ACABADO • </textPath></text></svg>
+        <img class="radar__logo" src="assets/logo-ea.png" alt="Monograma EA" width="120" height="42" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 · TU COTIZACIÓN (claro) ============ -->
+<section class="ruta bone" id="ruta" aria-labelledby="t-ruta">
+  <svg class="sello" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="c3" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><circle cx="80" cy="80" r="76" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/><text><textPath href="#c3">SIN COMPROMISO • ATENCIÓN PERSONALIZADA • </textPath></text><circle cx="80" cy="80" r="6" fill="#FF7A1A"/></svg>
+  <div class="wrap">
+    <header class="sec-head reveal" data-reveal="up">
+      <p class="eyebrow eyebrow--bone">09 — Tu cotización</p>
+      <h2 id="t-ruta">Cotizar es así de fácil.</h2>
+    </header>
+  </div>
+  <div class="ruta__scene" data-scene="ruta" id="rutaScene">
+    <div class="ruta__line" aria-hidden="true"><i class="ruta__fill"></i><i class="ruta__tip"></i></div>
+    <article class="rstep rstep--l reveal" data-reveal="left" style="--f:.14" data-node="0">
+      <span class="rstep__node" aria-hidden="true"></span><span class="rstep__num" aria-hidden="true">01</span>
+      <h3>Cuéntanos tu idea.</h3><p>Escríbenos por WhatsApp con fotos, medidas aproximadas o solo la idea. Nosotros aterrizamos el resto.</p>
+    </article>
+    <article class="rstep rstep--r reveal" data-reveal="right" style="--f:.46" data-node="1">
+      <span class="rstep__node" aria-hidden="true"></span><span class="rstep__num" aria-hidden="true">02</span>
+      <h3>Recibe tu presupuesto.</h3><p>Atención personalizada y presupuestos sin compromiso.</p>
+    </article>
+    <article class="rstep rstep--l reveal" data-reveal="left" style="--f:.76" data-node="2">
+      <span class="rstep__node" aria-hidden="true"></span><span class="rstep__num" aria-hidden="true">03</span>
+      <h3>Fabricamos e instalamos.</h3><p>Diseño, forja y acabado en taller; instalación profesional, limpia y garantizada.</p>
+    </article>
+  </div>
+  <div class="wrap ruta__cierre reveal" data-reveal="up">
+    <a class="btn btn--dark btn--lg btn--magnetic" href="#contacto" data-wa="Hola, estoy listo. Quiero mi cotización." data-cursor="COTIZAR">Estoy listo, quiero mi cotización</a>
+  </div>
+</section>
+
+<!-- ============ S11 · CONTACTO ============ -->
+<section class="sec contacto" id="contacto" aria-labelledby="t-contacto">
+  <canvas class="contacto__fx" id="contactoFx" aria-hidden="true"></canvas>
+  <div class="contacto__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec-head reveal" data-reveal="up">
+      <p class="eyebrow">10 — Contacto</p>
+      <h2 id="t-contacto">Cotiza tu proyecto hoy.</h2>
+      <p class="lead">Cuéntanos qué necesitas. Te respondemos por WhatsApp con atención personalizada y presupuesto sin compromiso.</p>
+    </header>
+    <div class="contacto__grid">
+      <div class="ccards">
+        <a class="ccard reveal" data-reveal="left" href="#contacto" data-wa="Hola, quiero información sobre sus servicios." data-cursor="WHATSAPP">
+          <span class="ccard__ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.72-.64c-3.03-1.3-5-4.35-5.15-4.55-.15-.2-1.23-1.63-1.23-3.1 0-1.48.77-2.2 1.05-2.5.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.32.38-.45.52-.15.15-.3.3-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.08 1.32 2.38 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/></svg></span>
+          <span><b>WhatsApp</b><small>55 2563 9482</small></span>
+        </a>
+        <a class="ccard reveal" data-reveal="left" data-delay="80" href="tel:+525525639482" data-cursor="LLAMAR">
+          <span class="ccard__ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <span><b>Llamadas</b><small>55 2563 9482</small></span>
+        </a>
+        <a class="ccard reveal" data-reveal="left" data-delay="160" href="tel:+525528659302" data-cursor="LLAMAR">
+          <span class="ccard__ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/><path d="M15 3a6 6 0 0 1 6 6"/></svg></span>
+          <span><b>Línea alterna</b><small>55 2865 9302</small></span>
+        </a>
+        <div class="ccard ccard--static reveal" data-reveal="left" data-delay="240">
+          <span class="ccard__ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span><b>Cobertura</b><small>Puebla · CDMX · Todo México</small></span>
+        </div>
+        <p class="resp reveal" data-reveal="up" data-delay="300">Responsable de proyecto: <strong>Ing. Eduardo Charis</strong></p>
+      </div>
+
+      <div class="form-wrap reveal" data-reveal="right" data-delay="100">
+        <form class="form" id="form" novalidate aria-label="Formulario de cotización">
+          <div class="field">
+            <input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required aria-describedby="e-nombre">
+            <label for="f-nombre">Nombre*</label>
+            <span class="err" id="e-nombre" role="alert"></span>
+          </div>
+          <div class="field field--sel">
+            <select id="f-tipo" name="tipo" required aria-describedby="e-tipo">
+              <option value="" selected disabled hidden></option>
+              <option>Portón o fachada</option>
+              <option>Estructura de acero</option>
+              <option>Techo o pergolado</option>
+              <option>Escalera o barandal</option>
+              <option>Reja o puerta de herrería</option>
+              <option>Mueble de herrería</option>
+              <option>Otro</option>
+            </select>
+            <label for="f-tipo">Tipo de proyecto*</label>
+            <span class="err" id="e-tipo" role="alert"></span>
+          </div>
+          <div class="field">
+            <input id="f-ciudad" name="ciudad" type="text" placeholder=" " autocomplete="address-level2">
+            <label for="f-ciudad">Ciudad o zona del proyecto</label>
+          </div>
+          <div class="field">
+            <textarea id="f-msg" name="mensaje" rows="4" placeholder=" "></textarea>
+            <label for="f-msg">Cuéntanos tu idea o medidas aproximadas</label>
+          </div>
+          <button class="btn btn--gold btn--lg btn--block btn--magnetic" id="formBtn" type="submit" data-cursor="ENVIAR"><span>Enviar mi proyecto por WhatsApp</span></button>
+          <p class="form__note" id="formNote" aria-live="polite">Te respondemos por WhatsApp. Sin compromiso.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ S12 · PIE ============ -->
+<footer class="foot" id="foot" data-scene="foot">
+  <div class="foot__ea" aria-hidden="true"><span class="foot__ea-in">EA</span></div>
+  <div class="wrap foot__wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <img src="assets/logo.png" alt="Logotipo de EA Estructuras y Herrerías" width="120" height="81" loading="lazy">
+        <p class="foot__lema">Diseño · Forja · Acabado</p>
+        <p class="foot__firma" aria-label="Ing. Eduardo Charis">Ing. Eduardo Charis</p>
+      </div>
+      <nav class="foot__col" aria-label="Navegación del pie">
+        <h3>Navegación</h3>
+        <a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#muebles">Muebles</a><a href="#especialidades">Especialidades</a><a href="#cobertura">Cobertura</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div class="foot__col">
+        <h3>Especialidades</h3>
+        <a href="#especialidades">Portones</a><a href="#especialidades">Estructuras</a><a href="#especialidades">Pergolados</a><a href="#especialidades">Escaleras</a><a href="#muebles">Muebles</a>
+      </div>
+      <div class="foot__col">
+        <h3>Contacto</h3>
+        <a href="#contacto" data-wa="Hola, quiero información sobre sus servicios.">WhatsApp 55 2563 9482</a>
+        <a href="tel:+525525639482">Llamadas 55 2563 9482</a>
+        <a href="tel:+525528659302">Línea alterna 55 2865 9302</a>
+        <span>Puebla · CDMX · Todo México</span>
+      </div>
+    </div>
+    <div class="foot__cta">
+      <a class="btn btn--gold btn--lg btn--magnetic" href="#contacto" data-wa="Hola, quiero hablar de mi proyecto." data-cursor="HABLEMOS">Hablemos de tu proyecto</a>
+    </div>
+    <div class="foot__legal">
+      <p>© 2026 EA Estructuras y Herrerías. Todos los derechos reservados.</p>
+      <button type="button" class="foot__up" id="toTop">Volver arriba ↑</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="wa" id="waFloat">
+  <span class="wa__bubble" id="waBubble" role="status">¿Hablamos de tu proyecto?</span>
+  <a class="wa__btn" href="#contacto" data-wa="Hola, quiero información sobre sus servicios." aria-label="Cotiza por WhatsApp">
+    <i class="wa__pulse" aria-hidden="true"></i>
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.72-.64c-3.03-1.3-5-4.35-5.15-4.55-.15-.2-1.23-1.63-1.23-3.1 0-1.48.77-2.2 1.05-2.5.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.32.38-.45.52-.15.15-.3.3-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.08 1.32 2.38 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/></svg>
+    <span class="wa__txt">Cotiza por WhatsApp</span>
+  </a>
+</div>
+
+</body>
+</html>
