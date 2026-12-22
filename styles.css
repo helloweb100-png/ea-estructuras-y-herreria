@@ -576,6 +576,25 @@ html:not(.motion) .pieza__in{animation:none}
   .idx__preview img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:cover;transition:opacity .35s}
 }
 
+/* ---------- 13b. OBRAS (galería) ---------- */
+.obras{background:var(--carbon)}
+.obras__grid{columns:2;column-gap:14px}
+.obra{break-inside:avoid;margin:0 0 14px}
+.obra .foto{background:var(--ink);border:1px solid rgba(201,162,75,.22)}
+.obra img{width:100%;height:auto;transition:transform .9s var(--ease)}
+.obras__cta{display:flex;justify-content:center;margin-top:40px}
+@media (hover:hover){
+  .obra:hover img{transform:scale(1.04)}
+}
+@media (min-width:768px){
+  .obras__grid{column-gap:20px}
+  .obra{margin-bottom:20px}
+  .obras__cta{margin-top:56px}
+}
+@media (min-width:1000px){
+  .obras__grid{columns:3}
+}
+
 /* ---------- 14. BENTO ---------- */
 .porque{background:var(--ink);overflow:clip}
 .porque__glow{position:absolute;left:50%;top:30%;width:min(110vw,1000px);aspect-ratio:1;translate:-50% -30%;background:radial-gradient(circle,rgba(201,162,75,.14),transparent 65%);pointer-events:none}
